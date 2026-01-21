@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة الطعام</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            padding: 30px 0;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 20px 0;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .food-image {
+            width: 100%;
+            height: 200px;
+            background: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            border: 2px dashed #ddd;
+        }
+
+        .food-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .item-details {
+            padding: 20px;
+        }
+
+        .item-name {
+            font-size: 1.4em;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .item-price {
+            font-size: 1.6em;
+            color: #667eea;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .price-tag {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .category-header {
+            color: white;
+            font-size: 2em;
+            margin: 40px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 3px solid rgba(255,255,255,0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ قائمة الطعام 🍽️</h1>
+            <p class="subtitle">أشهى المأكولات بأفضل الأسعار</p>
+        </header>
+
+        <h2 class="category-header">الأطباق الرئيسية</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP.webp" alt="مكرونة بشاميل">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">مكرونة بشاميل</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٨٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="download.webp" alt="جلاش باللحمة">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">جلاش باللحمة</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (1).webp" alt="ممبار">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">ممبار</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="download (1).webp" alt="كفتة رز">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">كفتة رز</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (2).webp" alt="كفتة لحمة">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">كفتة لحمة</div>
+                    <div class="item-price">
+                        <span class="price-tag">٣٠٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (15).webp" alt="برجر">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">برجر</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٦٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (3).webp" alt="بانيه شوي">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">بانيه شوي</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="download (3).webp" alt="بانيه قلي فجيتار">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">بانيه قلي فجيتار</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٦٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (4).webp" alt="كفتة فراخ">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">كفتة فراخ</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (5).webp" alt="سمبوسة باللحمة">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">سمبوسة باللحمة</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (6).webp" alt="سمبوسة بالجبنة المشكلة">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">سمبوسة بالجبنة المشكلة</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٦٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="download (4).webp" alt="كبدة بالردة">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">كبدة بالردة</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٤٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (7).webp" alt="كبدة إسكندراني">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">كبدة إسكندراني</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (9).webp" alt="محشي كرنب">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">محشي كرنب</div>
+                    <div class="item-price">
+                        <span class="price-tag">١٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (11).webp" alt="محاشي مشكلة">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">محاشي مشكلة</div>
+                    <div class="item-price">
+                        <span class="price-tag">١٦٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (10).webp" alt="محشي ورق عنب">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">محشي ورق عنب</div>
+                    <div class="item-price">
+                        <span class="price-tag">١٨٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (12).webp" alt="طبق أرز بسمتي">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">طبق أرز بسمتي</div>
+                    <div class="item-price">
+                        <span class="price-tag">٦٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (13).webp" alt="أرز معمر صغير">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">أرز معمر صغير</div>
+                    <div class="item-price">
+                        <span class="price-tag">٦٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (8).webp" alt="حمام محشي الجوز">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">حمام محشي الجوز</div>
+                    <div class="item-price">
+                        <span class="price-tag">٣٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                    <img src="OIP (14).webp" alt="فرخة محشية وسط">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">فرخة محشية وسط</div>
+                    <div class="item-price">
+                        <span class="price-tag">٢٦٠ج</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="category-header">الحلويات</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="food-image">
+                     <img src="OIP (16).webp" alt="كيلو جلاش مسكر">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">كيلو جلاش مسكر</div>
+                    <div class="item-price">
+                        <span class="price-tag">١٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                     <img src="OIP (17).webp" alt="صينيه كنافه بالكريمه">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">صينية كنافة بالكريمة</div>
+                    <div class="item-price">
+                        <span class="price-tag">١٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                     <img src="download (2).webp" alt="ارز بلبن الطبق">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">أرز بلبن الطبق</div>
+                    <div class="item-price">
+                        <span class="price-tag">١٥ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="food-image">
+                     <img src="OIP (18).webp" alt="صينيه كيكه حجم وسط">
+                </div>
+                <div class="item-details">
+                    <div class="item-name">صينية كيكة حجم وسط</div>
+                    <div class="item-price">
+                        <span class="price-tag">١٥٠ج</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
